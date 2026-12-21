@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventos da semana · Sinnoh Hack</title>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("tema") || "auto";</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span><b>SINNOH</b> HACK<small>Platinum · versão 0.95 beta</small></span></a>
+  <button class="busca" onclick="abrirBusca()">Buscar <kbd>Ctrl K</kbd></button>
+  <div class="acoes"><a class="ico" href="https://github.com/jlmaximo/sinnoh-hack" title="GitHub">GitHub</a>
+    <select id="tema" aria-label="Tema"><option value="auto">Auto</option><option value="light">Claro</option><option value="dark">Escuro</option></select>
+  </div>
+</header>
+<nav class="side"><details open><summary>Comece aqui</summary><ul>
+<li><a href="../index.html">Início</a></li>
+<li><a href="../patch/index.html">Aplicar o patch</a></li>
+<li><a href="../faq/index.html">Perguntas frequentes</a></li>
+<li><a href="../novidades/index.html">Novidades</a></li>
+<li><a href="../dificuldade/index.html">Dificuldade e level cap</a></li>
+<li><a href="../mecanicas/index.html">Mecânicas e opções</a></li>
+</ul></details>
+<details open><summary>Guia da aventura</summary><ul>
+<li><a href="../guia/index.html">Visão geral</a></li>
+<li><a href="../guia/cap01/index.html">1. A primeira insígnia</a></li>
+<li><a href="../guia/cap02/index.html">2. Floaroma e Eterna</a></li>
+<li><a href="../guia/cap03/index.html">3. Hearthome</a></li>
+<li><a href="../guia/cap04/index.html">4. Solaceon e Veilstone</a></li>
+<li><a href="../guia/cap05/index.html">5. Pastoria</a></li>
+<li><a href="../guia/cap06/index.html">6. Celestic e Canalave</a></li>
+<li><a href="../guia/cap07/index.html">7. Os lagos e Snowpoint</a></li>
+<li><a href="../guia/cap08/index.html">8. Spear Pillar e Sunyshore</a></li>
+<li><a href="../guia/cap09/index.html">9. A Liga Pokémon</a></li>
+<li><a href="../guia/pos-jogo/index.html">10. Pós-jogo</a></li>
+</ul></details>
+<details open><summary>Referência</summary><ul>
+<li><a href="../treinadores/index.html">Treinadores</a></li>
+<li><a href="../lendarios/index.html">Lendários e portais</a></li>
+<li><a href="../pokemon/index.html">Pokémon alterados</a></li>
+<li><a href="../evolucoes/index.html">Evoluções por item</a></li>
+<li><a href="../itens/index.html">Itens trocados</a></li>
+<li><a href="../clima/index.html">Clima por dia</a></li>
+<li><a href="../eventos/index.html" aria-current="page">Eventos da semana</a></li>
+<li><a href="../seguidores/index.html">Pokémon seguindo</a></li>
+</ul></details></nav>
+<div class="wrap">
+<main id="conteudo">
+<div class="crumbs"><a href="../index.html">Início</a><span>/</span><a href="../eventos/index.html">Eventos</a><span>/</span></div>
+<h1>Eventos da semana</h1>
+<p class="lead">No pós-jogo, cada dia da semana tem uma batalha ou um Pokémon diferente. Nas batalhas o prêmio vem só na primeira vitória, mas dá para lutar de novo no mesmo dia. Os Pokémon voltam toda semana.</p><div class="tab "><table><thead><tr><th>Dia</th><th>O que acontece</th><th>Onde</th><th>Prêmio</th></tr></thead><tbody><tr><td>Domingo</td><td>Batalha contra Cynthia</td><td>Eterna City</td><td>Lucky Egg</td></tr><tr><td>Segunda</td><td>Psyduck nível 50 acordado</td><td>Route 205 sul</td><td>-</td></tr><tr><td>Terça</td><td>Batalha contra Barry</td><td>Sandgem Town</td><td>Choice Scarf</td></tr><tr><td>Quarta</td><td>Pikachu nível 50 acordado</td><td>Route 209</td><td>-</td></tr><tr><td>Quinta</td><td>Clefairy nível 50 acordado</td><td>Route 211 leste</td><td>-</td></tr><tr><td>Sexta</td><td>Jigglypuff nível 50 acordado</td><td>Route 203</td><td>-</td></tr><tr><td>Sábado</td><td>Batalha contra Paul</td><td>Veilstone City</td><td>Life Orb</td></tr></tbody></table></div>
+</main>
+
+</div>
+<div id="busca" class="busca-modal" hidden><div class="caixa"><input id="q" placeholder="Buscar no site (Pokémon, cidade, item…)" autocomplete="off"><ul id="res"></ul></div></div>
+<script>window.RAIZ = "../";</script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

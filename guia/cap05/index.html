@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 5: Pastoria · Sinnoh Hack</title>
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("tema") || "auto";</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span><b>SINNOH</b> HACK<small>Platinum · versão 0.95 beta</small></span></a>
+  <button class="busca" onclick="abrirBusca()">Buscar <kbd>Ctrl K</kbd></button>
+  <div class="acoes"><a class="ico" href="https://github.com/jlmaximo/sinnoh-hack" title="GitHub">GitHub</a>
+    <select id="tema" aria-label="Tema"><option value="auto">Auto</option><option value="light">Claro</option><option value="dark">Escuro</option></select>
+  </div>
+</header>
+<nav class="side"><details open><summary>Comece aqui</summary><ul>
+<li><a href="../../index.html">Início</a></li>
+<li><a href="../../patch/index.html">Aplicar o patch</a></li>
+<li><a href="../../faq/index.html">Perguntas frequentes</a></li>
+<li><a href="../../novidades/index.html">Novidades</a></li>
+<li><a href="../../dificuldade/index.html">Dificuldade e level cap</a></li>
+<li><a href="../../mecanicas/index.html">Mecânicas e opções</a></li>
+</ul></details>
+<details open><summary>Guia da aventura</summary><ul>
+<li><a href="../../guia/index.html">Visão geral</a></li>
+<li><a href="../../guia/cap01/index.html">1. A primeira insígnia</a></li>
+<li><a href="../../guia/cap02/index.html">2. Floaroma e Eterna</a></li>
+<li><a href="../../guia/cap03/index.html">3. Hearthome</a></li>
+<li><a href="../../guia/cap04/index.html">4. Solaceon e Veilstone</a></li>
+<li><a href="../../guia/cap05/index.html" aria-current="page">5. Pastoria</a></li>
+<li><a href="../../guia/cap06/index.html">6. Celestic e Canalave</a></li>
+<li><a href="../../guia/cap07/index.html">7. Os lagos e Snowpoint</a></li>
+<li><a href="../../guia/cap08/index.html">8. Spear Pillar e Sunyshore</a></li>
+<li><a href="../../guia/cap09/index.html">9. A Liga Pokémon</a></li>
+<li><a href="../../guia/pos-jogo/index.html">10. Pós-jogo</a></li>
+</ul></details>
+<details open><summary>Referência</summary><ul>
+<li><a href="../../treinadores/index.html">Treinadores</a></li>
+<li><a href="../../lendarios/index.html">Lendários e portais</a></li>
+<li><a href="../../pokemon/index.html">Pokémon alterados</a></li>
+<li><a href="../../evolucoes/index.html">Evoluções por item</a></li>
+<li><a href="../../itens/index.html">Itens trocados</a></li>
+<li><a href="../../clima/index.html">Clima por dia</a></li>
+<li><a href="../../eventos/index.html">Eventos da semana</a></li>
+<li><a href="../../seguidores/index.html">Pokémon seguindo</a></li>
+</ul></details></nav>
+<div class="wrap">
+<main id="conteudo">
+<div class="crumbs"><a href="../../index.html">Início</a><span>/</span><a href="../../guia/index.html">Guia</a><span>/</span></div>
+<h1>Capítulo 5: Pastoria</h1>
+
+<p class="lead">Saindo de Veilstone pela Route 214 você chega a Pastoria, perto do Great Marsh.</p>
+<p><b>História principal neste capítulo:</b> Desça a Route 214, enfrente o Wake em Pastoria e corra atrás da Galáctica até a Route 213.</p>
+<h2 id="lider">Líder: Wake</h2><p>Nível máximo até vencer: <b>49</b>. No Fácil ele usa 5 Pokémon.</p><div class="tab "><table><thead><tr><th>Pokémon</th><th>Nível</th><th>Item</th><th>Golpes</th></tr></thead><tbody><tr><td>Gyarados</td><td>43</td><td>-</td><td>Bite, Aqua Tail, Dragon Rage, Twister</td></tr><tr><td>Quagsire</td><td>43</td><td>-</td><td>Mud Shot, Water Pulse, Amnesia, Yawn</td></tr><tr><td>Lumineon</td><td>45</td><td>-</td><td>Water Pulse, Silver Wind, Attract, Gust</td></tr><tr><td>Gastrodon</td><td>45</td><td>-</td><td>Muddy Water, Mud Bomb, Body Slam, Rain Dance</td></tr><tr><td>Golduck</td><td>47</td><td>-</td><td>Confusion, Water Pulse, Fury Swipes, Screech</td></tr><tr><td>Floatzel</td><td>49</td><td>Sitrus Berry</td><td>Aqua Jet, Crunch, Ice Fang, Brine</td></tr></tbody></table></div>
+<h2 id="missoes">Cenas, missões e batalhas</h2>
+<div class="filtros"><b>Seu jogo</b><label>Tipo <select id="ftipo"><option value="">Tudo</option><option value="principal">Principal</option><option value="lateral">Secundária</option><option value="batalha">Só batalhas</option></select></label><label><input type="checkbox" id="fesc"> Esconder as feitas</label><span id="fcont"></span></div>
+<div class="quests"><article class="quest" id="rival-barry-pastoria-antes-do-wake-cap-49" data-tags="principal batalha"><header><h3>Barry (rival)</h3><label class="feito"><input type="checkbox" data-q="rival-barry-pastoria-antes-do-wake-cap-49"> Feito</label></header><div class="meta"><span class="tag t-principal">Principal</span><span class="tag t-batalha">Batalha</span><span class="onde">Pastoria</span></div><p><b>Time mais forte:</b> Staraptor 45, Munchlax 44, Heracross 45</p></article><article class="quest" id="cena-misty-em-pastoria-ovo-de-mantyke" data-tags="lateral"><header><h3>Misty</h3><label class="feito"><input type="checkbox" data-q="cena-misty-em-pastoria-ovo-de-mantyke"> Feito</label></header><div class="meta"><span class="tag t-lateral">Secundária</span><span class="onde">Pastoria</span></div><p><b>Fala:</b> “Misty: I&#x27;m Misty, the Cerulean City Gym Leader! Water types rule!”</p><p><b>Presente:</b> um ovo de Mantyke</p><p><b>Quando:</b> Acontece uma vez, ao passar pelo lugar.</p></article><article class="quest" id="npc-conversa-a-pista-do-shaymin-pastoria" data-tags="lateral"><header><h3>A pista do Shaymin</h3><label class="feito"><input type="checkbox" data-q="npc-conversa-a-pista-do-shaymin-pastoria"> Feito</label></header><div class="meta"><span class="tag t-lateral">Secundária</span><span class="onde">Pastoria</span></div><p><b>Fala:</b> “I walked here from Hearthome by Route 212. The mansion garden was full of pink Gracidea flowers! I saw a tiny green Pokémon sleeping there. So cute!”</p></article><article class="quest" id="npc-conversa-o-cientista-e-as-correntes-vermelhas-past" data-tags="lateral"><header><h3>O cientista e as correntes vermelhas</h3><label class="feito"><input type="checkbox" data-q="npc-conversa-o-cientista-e-as-correntes-vermelhas-past"> Feito</label></header><div class="meta"><span class="tag t-lateral">Secundária</span><span class="onde">Pastoria</span></div><p><b>Fala:</b> “I study the three lake Pokémon: Uxie, Mesprit, Azelf. Legend says their power can form a Red Chain... ...a chain strong enough to bind Dialga and Palkia. A man in a space suit asked me about it. I&#x27;m worried.”</p></article><article class="quest" id="npc-missao-fa-de-croagunk-pastoria" data-tags="lateral"><header><h3>Fã de Croagunk</h3><label class="feito"><input type="checkbox" data-q="npc-missao-fa-de-croagunk-pastoria"> Feito</label></header><div class="meta"><span class="tag t-lateral">Secundária</span><span class="onde">Pastoria</span></div><p><b>Fala:</b> “Pastoria loves Croagunk! We even have a statue.”</p><p><b>Pede:</b> mostrar Croagunk no seu time</p><p><b>Prêmio:</b> Black Sludge</p></article><article class="quest" id="cena-flint-na-rota-214-saindo-de-veilstone-batalha-cap-" data-tags="lateral batalha"><header><h3>Flint</h3><label class="feito"><input type="checkbox" data-q="cena-flint-na-rota-214-saindo-de-veilstone-batalha-cap-"> Feito</label></header><div class="meta"><span class="tag t-lateral">Secundária</span><span class="tag t-batalha">Batalha</span><span class="onde">Rota 214, saindo de Veilstone</span></div><p><b>Fala:</b> “Flint: Name&#x27;s Flint. Elite Four. Volkner&#x27;s my best friend.”</p><p><b>Time:</b> Houndoom 45, Rapidash 45, Infernape 47</p><p><b>Prêmio:</b> Charcoal</p><p><b>Quando:</b> Acontece uma vez, ao passar pelo lugar. Se perder a batalha, a cena volta na próxima passada.</p></article><article class="quest" id="lendario-shaymin" data-tags="lateral batalha"><header><h3>Shaymin no jardim</h3><label class="feito"><input type="checkbox" data-q="lendario-shaymin"> Feito</label></header><div class="meta"><span class="tag t-lateral">Secundária</span><span class="tag t-batalha">Batalha</span><span class="onde">Route 212 norte, jardim da mansão</span></div><p><b>Pokémon:</b> Shaymin nível 42</p><p><b>Quando:</b> Depois de vencer a Maylene. Se fugir ou desmaiar, volta depois.</p></article></div>
+<nav class="prox"><a href="../cap04/index.html">← Capítulo 4</a>
+<a href="../cap06/index.html">Próximo capítulo →</a></nav>
+</main>
+<aside class="toc"><b>Nesta página</b><ul><li><a href="#lider">Líder</a></li><li><a href="#missoes">Cenas e missões</a></li></ul></aside>
+</div>
+<div id="busca" class="busca-modal" hidden><div class="caixa"><input id="q" placeholder="Buscar no site (Pokémon, cidade, item…)" autocomplete="off"><ul id="res"></ul></div></div>
+<script>window.RAIZ = "../../";</script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

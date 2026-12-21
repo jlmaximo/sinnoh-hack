@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novidades · Sinnoh Hack</title>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem("tema") || "auto";</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top">
+  <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span><b>SINNOH</b> HACK<small>Platinum · versão 0.95 beta</small></span></a>
+  <button class="busca" onclick="abrirBusca()">Buscar <kbd>Ctrl K</kbd></button>
+  <div class="acoes"><a class="ico" href="https://github.com/jlmaximo/sinnoh-hack" title="GitHub">GitHub</a>
+    <select id="tema" aria-label="Tema"><option value="auto">Auto</option><option value="light">Claro</option><option value="dark">Escuro</option></select>
+  </div>
+</header>
+<nav class="side"><details open><summary>Comece aqui</summary><ul>
+<li><a href="../index.html">Início</a></li>
+<li><a href="../patch/index.html">Aplicar o patch</a></li>
+<li><a href="../faq/index.html">Perguntas frequentes</a></li>
+<li><a href="../novidades/index.html" aria-current="page">Novidades</a></li>
+<li><a href="../dificuldade/index.html">Dificuldade e level cap</a></li>
+<li><a href="../mecanicas/index.html">Mecânicas e opções</a></li>
+</ul></details>
+<details open><summary>Guia da aventura</summary><ul>
+<li><a href="../guia/index.html">Visão geral</a></li>
+<li><a href="../guia/cap01/index.html">1. A primeira insígnia</a></li>
+<li><a href="../guia/cap02/index.html">2. Floaroma e Eterna</a></li>
+<li><a href="../guia/cap03/index.html">3. Hearthome</a></li>
+<li><a href="../guia/cap04/index.html">4. Solaceon e Veilstone</a></li>
+<li><a href="../guia/cap05/index.html">5. Pastoria</a></li>
+<li><a href="../guia/cap06/index.html">6. Celestic e Canalave</a></li>
+<li><a href="../guia/cap07/index.html">7. Os lagos e Snowpoint</a></li>
+<li><a href="../guia/cap08/index.html">8. Spear Pillar e Sunyshore</a></li>
+<li><a href="../guia/cap09/index.html">9. A Liga Pokémon</a></li>
+<li><a href="../guia/pos-jogo/index.html">10. Pós-jogo</a></li>
+</ul></details>
+<details open><summary>Referência</summary><ul>
+<li><a href="../treinadores/index.html">Treinadores</a></li>
+<li><a href="../lendarios/index.html">Lendários e portais</a></li>
+<li><a href="../pokemon/index.html">Pokémon alterados</a></li>
+<li><a href="../evolucoes/index.html">Evoluções por item</a></li>
+<li><a href="../itens/index.html">Itens trocados</a></li>
+<li><a href="../clima/index.html">Clima por dia</a></li>
+<li><a href="../eventos/index.html">Eventos da semana</a></li>
+<li><a href="../seguidores/index.html">Pokémon seguindo</a></li>
+</ul></details></nav>
+<div class="wrap">
+<main id="conteudo">
+<div class="crumbs"><a href="../index.html">Início</a><span>/</span><a href="../novidades/index.html">Novidades</a><span>/</span></div>
+<h1>Novidades</h1>
+<p class="lead">Todas as mudanças do projeto, da mais nova para a mais antiga.</p><div class="tab log"><table><thead><tr><th>Data</th><th>Mudança</th></tr></thead><tbody><tr><td>2026-12-21</td><td>Historia expandida, Capitulo 9: Palmer (pai do Barry) na saida da Victory Road, Looker conta o fim da Galactica, desafio Veteran Gideon (treinador 935, nv 74-76) antes da Elite 4</td></tr><tr><td>2026-12-21</td><td>Site do hack (tools/site.py): pagina do patch com aplicador no navegador, guia em 10 capitulos com missoes filtraveis, referencia (treinadores, lendarios, Pokemon, evolucoes, itens, clima, eventos), busca e tema escuro; gerado de data/ e do git log</td></tr><tr><td>2026-12-21</td><td>Historia expandida, Capitulos 6 a 8: Celestic (mito, missao do Bronzor), Canalave (biblioteca, Psyduck, desafio Sailor Hector 932), grunt no Lake Valor (933), Snowpoint (Snover), Sunyshore (ceu rasgado, Chatot, desafio Worker Ivan 934); NPC novo pega a altura da pessoa mais proxima; teste de conversa exige caixa de texto</td></tr><tr><td>2026-12-21</td><td>Historia expandida, Capitulo 5: Shaymin no jardim da Route 212 norte (nv 42, depois da Maylene), conversas e missao do Croagunk em Pastoria; desafiantes com visual proprio (Guitarist Rex, Breeder Lia); flags de esconder das cenas juntadas (26 livres); teste reprova tela de cima preta</td></tr><tr><td>2026-12-21</td><td>Historia expandida, Capitulo 4: grunt da Galactica em Solaceon (treinador novo 931), noticia do Shaymin, vizinho do Cyrus, missoes do Unown e do Riolu, desafio Nadia em Veilstone (930); sprites reaproveitados por falta de memoria</td></tr><tr><td>2026-12-21</td><td>Historia expandida, Capitulo 3: Barry na Route 207, Paul na Route 208 (treinador novo 928), professora do Cyrus, missao do Ponyta e desafio Dante em Hearthome (929); Route 209 sem chuva (travava a cena do Morty)</td></tr><tr><td>2026-12-20</td><td>Missoes nas cidades (Sandgem, Jubilife, Oreburgh, Floaroma, Eterna) e desafios opcionais (Rex em Oreburgh, Lia em Eterna)</td></tr><tr><td>2026-12-20</td><td>Historia expandida, Capitulo 2: grunt da Galactica na Route 204, Shaymin avistado em Floaroma, Gardenia em Eterna</td></tr><tr><td>2026-12-20</td><td>Historia expandida, Capitulo 1: Prof. Oak em Sandgem, Barry e o pai na Route 202, reporter da Jubilife TV, Paul na Route 203, desabamento na mina de Oreburgh</td></tr><tr><td>2026-12-20</td><td>Clima por dia: chuva nas rotas do leste e na 212 sul, neve e nevasca na 216, Acuity e Snowpoint (sem tempestade, que deixava o mapa preto)</td></tr><tr><td>2026-12-20</td><td>0.95: epílogo Galáctico (Mars, Jupiter, Saturn), falas e níveis novos dos lendários, corrida automática, texto rápido, opções AUTO-RUN e FOLLOWER no PC</td></tr><tr><td>2026-12-20</td><td>Seguidor com fêmeas e formas; Manaphy no 16º portal (493/493 de verdade); Sunyshore com cores vivas; correções: Venn e Bruno travavam (memória em mapas cheios), seguidor sai do caminho nas cenas</td></tr><tr><td>2026-12-20</td><td>Paletas novas: 4 molduras com temas de Sinnoh, Ace Trainers em outras cores, Battle Zone no outono</td></tr><tr><td>2026-12-20</td><td>Seguidor shiny com a paleta shiny do HGSS</td></tr><tr><td>2026-12-20</td><td>Lendário sai do portal com sprite do HGSS; seguidor volta certo depois de batalha; ids próprios (não mexe mais no portal vermelho)</td></tr><tr><td>2026-12-20</td><td>Pokémon seguindo: os 12 grandes em 64x64 (molde de 16 quadros e modelo do Regigigas)</td></tr><tr><td>2026-12-20</td><td>Pokémon seguindo fase 2: sprites do HGSS para 481 espécies (rotina nova no ITCM troca a textura na hora)</td></tr><tr><td>2026-12-20</td><td>Pokémon seguindo (fase 1): o 1º do time segue o jogador em 555 mapas, 31 espécies com sprite do jogo</td></tr><tr><td>2026-12-20</td><td>Eventos por dia da semana, LEIA-ME e versão do patch</td></tr><tr><td>2026-12-20</td><td>Tipos novos e Pokémon pouco usados mais fortes: Luxray Elétrico/Noturno, Purugly Normal/Noturno, Lopunny Normal/Lutador, Pachirisu e mais 8 reforçados</td></tr><tr><td>2026-12-20</td><td>Aplicador do patch no navegador (dist/aplicar.html): confere a ROM e gera o .nds offline</td></tr><tr><td>2026-12-20</td><td>Mestres de Tipo, patch BPS e suporte a mudança de tipo</td></tr><tr><td>2026-12-20</td><td>Arceus pelas Plates: estudioso em Celestic abre o portal com as 16</td></tr><tr><td>2026-12-20</td><td>Pokédex 493/493: portais de lendários, Regis, Shaymin, Darkrai e rotas do pós-game</td></tr><tr><td>2026-12-20</td><td>Pós-game: Torneio dos Campeões, revanches e tutores grátis</td></tr><tr><td>2026-12-20</td><td>Teste automático das cenas, Elite Four no caminho e conveniências</td></tr><tr><td>2026-12-20</td><td>Pokedex de Sinnoh 209/210: Stunky (R206), Glameow (R208/R218), Misdreavus (Lost Tower noite); tools/dexcheck.py</td></tr><tr><td>2026-12-20</td><td>Paul na Liga: premio = 5 Max Revive</td></tr><tr><td>2026-12-20</td><td>Paul na Liga: premio maior (Master Ball, 5 Max Revive, 5 Max Elixir); cenas aceitam lista de premios</td></tr><tr><td>2026-12-20</td><td>Paul: encontro final na Liga (saida do Victory Road); checagem de caminho agora trata agua como bloqueio</td></tr><tr><td>2026-12-20</td><td>Cenas que param o jogador: Paul 3x, Brock/Erika/Misty (ovos), Morty/Bruno (batalha + premio); colisao do mapa conferida no build</td></tr><tr><td>2026-12-19</td><td>Anime: Paul como NPC novo em Veilstone e Snowpoint, com batalhas (data/anime.json, tools/anime.py)</td></tr><tr><td>2026-12-19</td><td>Equipe Galactica mais dificil: times novos de Mars/Jupiter/Saturn/Cyrus (data/galactica.json) e recrutas reforcados</td></tr><tr><td>2026-12-19</td><td>Rivais: Barry com times novos (Munchlax/Snorlax, Heracross, inicial evoluido cedo) e Dawn/Lucas com 3 batalhas (Route 207, Veilstone, Lake Verity)</td></tr><tr><td>2026-12-19</td><td>Itens bons na jornada: 22 itens do chao trocados (Rare Candy infinito na Route 202, Leftovers, Life Orb, Choice...)</td></tr><tr><td>2026-12-19</td><td>Itens segurados em todos os pokemon das batalhas especiais (Normal/Dificil; o Facil tira)</td></tr><tr><td>2026-12-19</td><td>Exp. Share do time todo com opcao EXP. SHARE no menu do PC (ligada por padrao, todas as dificuldades)</td></tr><tr><td>2026-12-19</td><td>Escolha de dificuldade (Facil/Normal/Dificil) no inicio: tamanho dos times dos lideres, niveis originais e sem itens no Facil, IVs maximos e IA completa no Dificil, Facil sem cap de XP</td></tr><tr><td>2026-12-19</td><td>Repel automatico: no fim oferece usar outro do mesmo tipo; checklist da Fase 2 atualizado</td></tr><tr><td>2026-12-19</td><td>Sem HM para avancar: scripts de Cut/Surf/Strength/etc aceitam qualquer pokemon (insignia ainda exigida)</td></tr><tr><td>2026-12-19</td><td>TMs infinitos</td></tr><tr><td>2026-12-19</td><td>Exp. Share para o time todo: quem lutou recebe tudo, o resto metade; ovo nao ganha XP</td></tr><tr><td>2026-12-19</td><td>Curva do Anil aplicada em todos os treinadores e encontros</td></tr><tr><td>2026-12-19</td><td>Curva de niveis do Anil: caps 14-75, ginasios e evolucoes na escala nova</td></tr><tr><td>2026-12-19</td><td>Evolucoes por item segurado com nivel minimo (patch EvoHeld)</td></tr><tr><td>2026-12-19</td><td>Fase 2: level cap por insignias e Rare Candy infinita (codigo novo na ITCM)</td></tr><tr><td>2026-12-19</td><td>Checklist de teste: ginasios 4-8 e evolucoes por item</td></tr><tr><td>2026-12-19</td><td>Ginasios 4 a 8 no Normal: 6 pokemon cada, as no level cap com Sitrus Berry</td></tr><tr><td>2026-12-19</td><td>Ignora prints, savestates e comandos temporarios do teste</td></tr><tr><td>2026-12-19</td><td>Teste automatico no BizHawk, nomes da ROM e evolucoes por troca viram item segurado</td></tr><tr><td>2026-12-19</td><td>Fase 1: times novos de Roark (4), Gardenia (5) e Fantina (6) no Normal</td></tr><tr><td>2026-12-19</td><td>Fase 1: habilidades novas dos iniciais e reforco do Torterra</td></tr><tr><td>2026-12-19</td><td>Fase 1: encontros das rotas iniciais (201-205, Lago Verity, Portao de Oreburgh, Floresta Eterna)</td></tr><tr><td>2026-12-19</td><td>Fase 0: script de extracao da ROM base (Platinum EUA, CPUE rev 0)</td></tr></tbody></table></div>
+</main>
+
+</div>
+<div id="busca" class="busca-modal" hidden><div class="caixa"><input id="q" placeholder="Buscar no site (Pokémon, cidade, item…)" autocomplete="off"><ul id="res"></ul></div></div>
+<script>window.RAIZ = "../";</script>
+<script src="../assets/site.js"></script>
+</body>
+</html>
