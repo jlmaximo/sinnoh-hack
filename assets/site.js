@@ -4,6 +4,13 @@
   tema.value = localStorage.getItem("tema") || "auto";
   tema.onchange = () => { localStorage.setItem("tema", tema.value); document.documentElement.dataset.theme = tema.value; };
 
+  // ---- modo Visual ou Lista
+  const raiz = document.documentElement, botoes = [...document.querySelectorAll(".modo button")];
+  const marca = () => botoes.forEach(b => b.setAttribute("aria-pressed", b.dataset.m === raiz.dataset.modo));
+  botoes.forEach(b => b.onclick = () => { raiz.dataset.modo = b.dataset.m; localStorage.setItem("modo", b.dataset.m); marca(); });
+  marca();
+  document.querySelectorAll(`[data-dia="${new Date().getDay()}"]`).forEach(e => e.classList.add("hoje"));
+
   // ---- busca
   const modal = document.getElementById("busca"), q = document.getElementById("q"), res = document.getElementById("res");
   let carregou = false;
