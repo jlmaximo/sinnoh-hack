@@ -16,7 +16,7 @@
   let carregou = false;
   window.abrirBusca = function () {
     modal.hidden = false; q.value = ""; res.innerHTML = ""; q.focus();
-    if (!carregou) { const s = document.createElement("script"); s.src = RAIZ + "assets/busca.js"; document.head.appendChild(s); carregou = true; }
+    if (!carregou) { const s = document.createElement("script"); s.src = RAIZ + "assets/busca.js"; s.onload = () => q.oninput(); document.head.appendChild(s); carregou = true; }
   };
   const fechar = () => { modal.hidden = true; };
   modal.onclick = e => { if (e.target === modal) fechar(); };
@@ -32,7 +32,7 @@
     for (const p of BUSCA) {
       const t = norm(p.t), x = norm(p.x), i = x.indexOf(termo);
       if (t.includes(termo) || i >= 0) {
-        const trecho = i >= 0 ? p.x.slice(Math.max(0, i - 40), i + 80) : "";
+        const trecho = i < 0 ? "" : (i > 40 ? "… " + p.x.slice(i - 40, i + 80).replace(/^\S*\s/, "") : p.x.slice(0, i + 80)).replace(/\s\S*$/, " …");
         achados.push({ p, nota: t.includes(termo) ? 0 : 1, trecho });
       }
     }
@@ -42,6 +42,20 @@
       "<li><small>Nada encontrado.</small></li>";
   };
   q.onkeydown = e => { if (e.key === "Enter") { const a = res.querySelector("a"); if (a) location.href = a.href; } };
+
+  // ---- "Onde achar cada Pokémon": mostra só quem tem o que foi escrito (nome, lugar ou jeito)
+  const fonde = document.getElementById("fonde");
+  if (fonde) {
+    const itens = [...document.querySelectorAll("[data-onde]")].map(el => ({ el, x: norm(el.textContent) }));
+    const conta = document.getElementById("fondecont");
+    fonde.oninput = () => {
+      const termo = norm(fonde.value.trim());
+      let vis = 0;
+      for (const i of itens) { i.el.hidden = !i.x.includes(termo); vis += !i.el.hidden; }
+      conta.textContent = termo ? `${vis / 2} de ${itens.length / 2}` : "";      // cada um está duas vezes: Visual e Lista
+    };
+    fonde.oninput();
+  }
 
   // ---- filtros e "Feito" do guia
   const ftipo = document.getElementById("ftipo");

@@ -5,6 +5,7 @@
   const crc32 = (b, end = b.length) => { let c = 0xFFFFFFFF; for (let i = 0; i < end; i++) c = CRC[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
   const u32 = (b, o) => (b[o] | b[o + 1] << 8 | b[o + 2] << 16 | b[o + 3] << 24) >>> 0;
   const hex = n => n.toString(16).toUpperCase().padStart(8, "0");
+  const SEM_ASSINATURA = 0x1D8A5220;      // cópia sem a assinatura do cabeçalho: o patch dá o mesmo resultado (tools/patch.py)
 
   function applyBps(src, patch) {
     if (String.fromCharCode(...patch.slice(0, 4)) !== "BPS1") throw "O arquivo do patch não é um BPS.";
@@ -44,7 +45,7 @@
     const titulo = String.fromCharCode(...rom.slice(0, 12)).replace(/\0/g, ""), codigo = String.fromCharCode(...rom.slice(12, 16));
     if (codigo !== "CPUE") {
       passo(1, "bad", `1. ROM errada: ${titulo || "?"} (${codigo})`);
-      msg("O patch precisa da Pokémon Platinum (US), código CPUE.", "bad"); return;
+      msg("O patch precisa da Pokémon Platinum (US), a versão americana.", "bad"); return;
     }
     passo(1, "ok", `1. ${titulo} (${codigo}), ${(rom.length / 1048576).toFixed(0)} MiB`);
     passo(2, "vez", "2. Baixando o patch…");
@@ -61,10 +62,11 @@
 
   async function comPatch(bps) {
     passo(2, "ok", `2. Patch baixado (${(bps.length / 1048576).toFixed(1)} MB)`);
-    const esperado = u32(bps, bps.length - 12);
-    if (crc32(rom) !== esperado) {
-      passo(3, "bad", "3. A ROM não é a Platinum (US) limpa");
-      msg(`O CRC32 da sua ROM é ${hex(crc32(rom))}, mas o patch espera ${hex(esperado)}. Use um dump limpo, sem outros patches.`, "bad");
+    const esperado = u32(bps, bps.length - 12), lido = crc32(rom);
+    if (lido !== esperado && lido !== SEM_ASSINATURA) {
+      passo(3, "bad", "3. Esta ROM não serve");
+      msg(rom[0x1E] ? "Sua ROM é da segunda tiragem americana (Rev 1). O patch só serve na primeira (Rev 0)."
+        : `O CRC32 da sua ROM é ${hex(lido)}, e o patch espera ${hex(esperado)}. Use um dump limpo, sem nenhum outro patch.`, "bad");
       throw "rom";
     }
     passo(3, "vez", "3. Aplicando…");

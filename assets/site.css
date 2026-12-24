@@ -18,6 +18,7 @@
   }
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--top) + 16px); }
 body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--fg); }
 a { color: var(--acc); text-decoration: none; }
@@ -94,6 +95,7 @@ tr:last-child td { border-bottom: 0; }
 .capitulos { padding-left: 22px; } .capitulos li { margin: 8px 0; } .capitulos span { display: block; font-size: 14px; color: var(--muted); }
 .filtros { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; padding: 12px 16px; border: 1px solid var(--line);
   border-radius: 10px; background: var(--card); font-size: 14px; margin-bottom: 16px; }
+.filtros #fonde { font: inherit; width: min(100%, 320px); background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; }
 .filtros select { font: inherit; background: var(--bg); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; }
 #fcont { color: var(--muted); margin-left: auto; }
 .quest { border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 14px 18px; margin-bottom: 12px; }
@@ -175,6 +177,7 @@ tr:last-child td { border-bottom: 0; }
 .golpes { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; font-size: 14px; }
 .golpes li { display: flex; align-items: baseline; gap: 6px; line-height: 1.35; } .golpes li::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 3px; background: var(--a); }
 .seg { font-size: 14px; color: var(--muted); } .seg b { color: var(--fg); }
+.quest .rot-time, .rot-time { margin: 12px 0 0; font-size: 13.5px; font-weight: 600; color: var(--muted); }
 .fila { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 10px; padding: 0; margin: 10px 0; }
 .fila li { display: flex; gap: 9px; align-items: center; min-width: 0; } .fila b { display: block; font-size: 14.5px; line-height: 1.2; }
 .fila small { color: var(--muted); font-size: 13px; line-height: 1.25; display: block; } .fila i { font-style: normal; }
