@@ -1,0 +1,124 @@
+/* Os mapas (tools/mapas_site.py), por cima de site.css. Todas as classes daqui começam com mp-.
+   Vermelho redondo = treinador, azul quadrado = item, losango laranja = item escondido, hexágono verde = Pokémon parado. */
+.mp-t { --f: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 27'%3E%3Ccircle cx='13.5' cy='13.5' r='13.4' fill='%2314171f'/%3E%3Ccircle cx='13.5' cy='13.5' r='12.4' fill='%23fff'/%3E%3Ccircle cx='13.5' cy='13.5' r='10.4' fill='%23c62f2f'/%3E%3C/svg%3E"); }
+.mp-i { --f: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 27'%3E%3Crect x='.6' y='.6' width='25.8' height='25.8' rx='6' fill='%2314171f'/%3E%3Crect x='1.6' y='1.6' width='23.8' height='23.8' rx='5' fill='%23fff'/%3E%3Crect x='3.6' y='3.6' width='19.8' height='19.8' rx='3' fill='%231f62c9'/%3E%3C/svg%3E"); }
+.mp-e { --f: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 27'%3E%3Cg transform='rotate(45 13.5 13.5)'%3E%3Crect x='3.4' y='3.4' width='20.2' height='20.2' rx='3.5' fill='%2314171f'/%3E%3Crect x='4.2' y='4.2' width='18.6' height='18.6' rx='3' fill='%23fff'/%3E%3Crect x='5.8' y='5.8' width='15.4' height='15.4' rx='1.8' fill='%23b85c00'/%3E%3C/g%3E%3C/svg%3E"); --s: 33px; }
+.mp-k { --f: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 27'%3E%3Cpath d='M13.5 0 25.4 6.7v13.6L13.5 27 1.6 20.3V6.7z' fill='%2314171f'/%3E%3Cpath d='M13.5 1.2 24.4 7.3v12.4L13.5 25.8 2.6 19.7V7.3z' fill='%23fff'/%3E%3Cpath d='M13.5 3.5 22.4 8.5v10L13.5 23.5 4.6 18.5v-10z' fill='%231d7a3e'/%3E%3C/svg%3E"); --s: 30px; }
+.mp-n, .mp-p b { width: var(--s, 27px); height: var(--s, 27px); background: var(--f) center / 100% 100% no-repeat; color: #fff; font: 700 13px/1 var(--titulo); display: grid; place-items: center; }
+.mp-n { flex: none; } a.mp-n:hover { text-decoration: none; transform: scale(1.18); }
+
+/* o mapa e quem está nele: a página é mais larga que as outras, para os dois caberem lado a lado */
+main:has(> .mp-sala), main:has(> .mp-mundo) { flex-basis: 1560px; }
+.mp-linha { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-start; margin: 18px 0 26px; }
+.mp-mapa { --cheio: calc(var(--w) * var(--z) * 1px); flex: 0 1 var(--cheio); min-width: 0; max-width: 100%; }
+.mp-caixa { overflow: auto; border-radius: 14px; background: #000; }
+.mp-caixa:focus-visible, .mp-mundo:focus-visible { outline: 3px solid var(--acc2); outline-offset: 2px; }
+.mp-im { position: relative; overflow: hidden; width: max(var(--cheio) * .72, min(100%, var(--cheio))); }
+.mp-im > img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.mp-rola .mp-im { width: var(--cheio); } .mp-rola .mp-caixa { max-height: 88vh; }
+.mp-perto { display: inline-flex; gap: 8px; align-items: center; min-height: 32px; margin: 6px 4px 0; font-size: 15px; cursor: pointer; }
+.mp-arrasta { display: none; margin-left: 12px; font-size: 14px; color: var(--muted); } .mp-rola .mp-arrasta { display: inline; }
+.mp-perto input { width: 18px; height: 18px; margin: 0; accent-color: var(--acc); }
+.mp-mapa:has(.mp-perto input:checked) { flex-basis: 100%; }
+.mp-mapa:has(.mp-perto input:checked) .mp-im { width: calc(var(--cheio) * 2); }
+.mp-mapa:has(.mp-perto input:checked) .mp-caixa { max-height: 88vh; }
+
+.mp-p { position: absolute; width: 0; height: 0; z-index: 2; }
+.mp-p b { position: absolute; left: calc(var(--x) * 1px - var(--s, 27px) / 2); top: calc(var(--y) * 1px - var(--s, 27px) / 2); }
+.mp-p i { position: absolute; left: 0; top: -1.5px; width: calc(var(--l) * 1px); height: 3px; background: #fff; box-shadow: 0 0 0 1px #14171f; transform: rotate(calc(var(--g) * 1deg)); transform-origin: 0 50%; }
+.mp-p i::before { content: ""; position: absolute; left: -5px; top: -3.5px; width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 1px solid #14171f; box-sizing: border-box; }
+.mp-p:hover, .mp-p:focus-visible, .mp-p.aceso, .mp-p:target { z-index: 6; outline: 0; }
+.mp-p:hover::after, .mp-p:focus-visible::after, .mp-p.aceso::after, .mp-p:target::after { content: ""; position: absolute; left: calc(var(--x) * 1px - 23px); top: calc(var(--y) * 1px - 23px);
+  width: 46px; height: 46px; box-sizing: border-box; border-radius: 50%; border: 5px solid #ffcf5c; box-shadow: 0 0 0 1.5px #14171f, inset 0 0 0 1.5px #14171f; pointer-events: none; }
+.mp-p:hover::before, .mp-p:focus-visible::before { content: attr(data-nome); position: absolute; left: calc(var(--x) * 1px + 28px); top: calc(var(--y) * 1px - 14px); height: 28px; padding: 0 11px;
+  border-radius: 7px; background: #14171f; color: #fff; font: 700 14px/28px var(--titulo); white-space: nowrap; pointer-events: none; }
+.mp-p.mp-v::before { left: auto !important; right: calc(var(--x) * -1px + 28px); }
+
+/* placas: por onde se sai (amarelas), portas (escuras) e a faixa em que uma batalha começa */
+.mp-s, .mp-d { position: absolute; z-index: 1; padding: 0 8px; white-space: nowrap; }
+.mp-s { transform: translate(-50%, -50%); border-radius: 7px; background: #ffcf5c; color: #20190a; font: 700 14px/26px var(--titulo); box-shadow: 0 0 0 1.5px #14171f; }
+.mp-d { transform: translate(calc(-50% + var(--x) * 1px), calc(-50% + var(--y) * 1px)); border-radius: 6px; background: #14171fe6; color: #fff; font: 600 13px/24px var(--titulo); }
+a.mp-d { box-shadow: 0 0 0 1.5px #ffffffd9; }
+a.mp-s:hover, a.mp-d:hover { z-index: 5; }
+.mp-f { position: absolute; border: 2px dashed #fff; border-radius: 3px; background: #e0402e66; box-shadow: 0 0 0 1px #14171f99; }
+
+.mp-quem { flex: 1 1 236px; min-width: 0; position: sticky; top: calc(var(--top) + 18px); }
+.mp-quem :is(h2, h3, h4) { margin: 0 0 4px 8px; font-size: 17px; }
+.mp-quem ul { list-style: none; margin: 0 0 16px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 214px), 1fr)); gap: 1px 10px; align-items: start; }
+.mp-quem a { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 3px 8px; border-radius: 9px; color: var(--fg); font-size: 15px; line-height: 1.25; }
+.mp-quem a .mp-n { margin: 0 calc((33px - var(--s, 27px)) / 2); }
+.mp-quem small { display: block; font-size: 13.5px; color: var(--muted); }
+.mp-quem a:hover, .mp-quem a.aceso { background: var(--acc-bg); text-decoration: none; }
+.mp-obs { margin: 6px 0; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.mp-obs .mp-f { display: inline-block; position: static; width: 34px; height: 15px; margin-right: 4px; vertical-align: -2px; }
+
+/* batalhas, itens e Pokémon parados: um pedaço do mapa, três vezes maior, em cada cartão */
+.mp-janela { display: grid; place-items: center; background-color: #000; background-repeat: no-repeat; image-rendering: pixelated; }
+.mp-lutas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 16px; margin: 14px 0 26px; }
+.mp-luta { display: grid; grid-template-columns: 138px minmax(0, 1fr); margin: 0; }
+.mp-luta .luta-t { grid-column: 2; min-height: 150px; padding: 14px 18px 15px; }
+.mp-luta:not(:has(> .mp-janela)) { grid-template-columns: minmax(0, 1fr); } .mp-luta:not(:has(> .mp-janela)) .luta-t { grid-column: 1; min-height: 0; }
+.mp-luta header { align-items: center; gap: 3px 10px; } .mp-luta .onde { margin: 0; flex-basis: 100%; }
+.mp-luta .fila { margin: 10px 0 4px; } .mp-luta .rot-time { margin-top: 10px; }
+.mp-luta.larga { grid-column: 1 / -1; }
+.larga .mp-times { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 26px; }
+.mp-coisas .mp-janela { height: 118px; margin: -14px -16px 4px; }
+.mp-coisas.largo .mp-janela { height: 176px; }
+.mp-luta.aceso, .mp-coisas .aceso { border-color: var(--acc2); box-shadow: 0 0 0 2px var(--acc2); }
+.mp-luta:target, .mp-coisas .cartao:target { outline: 4px solid var(--acc2); outline-offset: 2px; }
+tr.aceso td, .mp-sala tr:target td { background: var(--acc-bg); }
+
+/* Pokémon selvagens: um cartão por jeito, com a chance em barra */
+.mp-modo { align-self: start; }
+.mp-bichos { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 11px; }
+.mp-bichos.dois { grid-template-columns: 1fr 1fr; }
+.mp-bichos li { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; gap: 3px 11px; align-items: center; }
+.mp-bichos b { display: block; font-size: 15.5px; line-height: 1.2; } .mp-bichos small { display: block; font-size: 14px; line-height: 1.3; color: var(--muted); }
+.mp-bichos em { font: 700 18px/1 var(--titulo); }
+.mp-bichos .emb { grid-row: 1 / 3; }
+.mp-bichos.dois .emb { grid-row: 1; }
+.mp-bar { grid-column: 2 / 4; height: 7px; border-radius: 4px; background: linear-gradient(90deg, var(--acc) var(--p), var(--bg2) 0); }
+
+.mp-outras { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; margin: 14px 0 24px; }
+.mp-outras figure { margin: 0; max-width: 100%; }
+.mp-outras img { display: block; max-width: 100%; height: auto; border-radius: 10px; image-rendering: pixelated; }
+.mp-outras figcaption { padding: 7px 2px 0; font-size: 15px; color: var(--muted); }
+
+/* os lugares em cartões grandes */
+.mp-cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 20px; margin: 16px 0 26px; }
+.mp-cartao i { display: grid; place-items: center; height: 336px; overflow: hidden; background: #000; }
+.mp-cartao img { width: max(512px, 100%); height: 336px; max-width: none; object-fit: cover; image-rendering: pixelated; }
+.mp-menor { grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; } .mp-menor i { height: 250px; }
+.mp-cartao span { margin-bottom: 15px; }
+
+/* Sinnoh vista de cima */
+.mp-mundo { overflow-x: auto; border-radius: 18px; background: #000; margin: 18px 0 8px; }
+.mp-mundo > div { position: relative; min-width: 1000px; }
+.mp-mundo img { display: block; width: 100%; height: auto; }
+.mp-mundo a { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; font-family: var(--titulo); }
+.mp-mundo a:hover { text-decoration: none; }
+.mp-c { z-index: 3; padding: 0 8px; border-radius: 7px; background: #14171f; color: #fff; font-size: 15px; font-weight: 700; line-height: 27px; box-shadow: 0 0 0 2px #fff; }
+.mp-r { z-index: 2; min-width: 38px; padding: 0 5px; border-radius: 6px; background: #ffcf5c; color: #20190a; font-size: 14px; font-weight: 700; line-height: 25px; text-align: center; box-shadow: 0 0 0 1.5px #14171f; }
+.mp-g { z-index: 1; width: 24px; height: 24px; }
+.mp-g::before { content: ""; position: absolute; z-index: 1; inset: 4px; border-radius: 50%; background: #7a3fd0; border: 2px solid #fff; box-shadow: 0 0 0 1px #14171f; }
+.mp-g span { position: absolute; left: calc(50% + var(--x) * 1px); top: calc(50% + var(--y) * 1px); transform: translate(-50%, -50%); padding: 0 8px; border-radius: 5px; background: #14171fd9; color: #fff; font-size: 12.5px; font-weight: 600; line-height: 21px; }
+.mp-g i { position: absolute; left: 50%; top: calc(50% - 1px); width: calc(var(--l) * 1px); height: 2px; background: #fff; box-shadow: 0 0 0 1px #14171f; transform: rotate(calc(var(--g) * 1deg)); transform-origin: 0 50%; }
+.mp-mundo a:hover, .mp-mundo a:focus-visible { z-index: 7; }
+.mp-c:hover, .mp-r:hover, .mp-g:hover span, .mp-c:focus-visible, .mp-r:focus-visible, .mp-g:focus-visible span { background: #fff; color: #14171f; box-shadow: 0 0 0 3px #ffcf5c, 0 0 0 4.5px #14171f; }
+
+@media (min-width: 1280px) and (max-width: 1365px) { .mp-mundo { margin-inline: -36px; } .mp-mundo > div { min-width: 990px; } }
+@media (max-width: 860px) {
+  /* no celular o mapa enche a tela, entre o tamanho natural e o dobro dele */
+  .mp-im, .mp-rola .mp-im { width: clamp(var(--w) * 1px, 100%, var(--w) * 2px); }
+  .mp-mapa:has(.mp-perto input:checked) .mp-im { width: clamp(var(--w) * 2px, 200%, var(--w) * 4px); }
+  .mp-caixa, .mp-rola .mp-caixa, .mp-mapa:has(.mp-perto input:checked) .mp-caixa { max-height: 74vh; }
+  .mp-mapa { flex-basis: 100%; }
+  .mp-rola .mp-arrasta { display: none; } .mp-mapa.mp-larga .mp-arrasta { display: inline; }
+  .mp-mundo { margin-inline: -16px; border-radius: 0; }
+}
+@media (max-width: 520px) {
+  .mp-luta { grid-template-columns: minmax(0, 1fr); } .mp-luta .luta-t { grid-column: 1; min-height: 0; }
+  .mp-luta .mp-janela { height: 132px; }
+  .mp-coisas.mini { grid-template-columns: 1fr 1fr; gap: 10px; } .mp-coisas.mini :is(h2, h3, h4) { min-width: 0; font-size: 15px; overflow-wrap: anywhere; }
+  .mp-cartao i { height: 250px; }
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dificuldade e level cap · Sinnoh Hack</title>
+<title>Dificuldade e nível máximo · Sinnoh Hack</title>
 <link rel="stylesheet" href="../assets/site.css">
 <script>document.documentElement.dataset.theme = localStorage.getItem("tema") || "auto"; document.documentElement.dataset.modo = localStorage.getItem("modo") || "visual";</script>
 </head>
@@ -12,7 +12,7 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
-  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span><b>SINNOH</b> HACK<small>Platinum · versão 0.97 beta</small></span></a>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span>SINNOH HACK<small>Platinum · versão 0.97 beta</small></span></a>
   <button class="busca" onclick="abrirBusca()">Buscar <kbd>Ctrl K</kbd></button>
   <div class="acoes">
     <div class="modo" role="group" aria-label="Modo de visão"><button type="button" data-m="visual">Visual</button><button type="button" data-m="lista">Lista</button></div><a class="ico" href="https://github.com/jlmaximo/sinnoh-hack" title="GitHub">GitHub</a>
@@ -24,22 +24,25 @@
 <li><a href="../patch/index.html">Aplicar o patch</a></li>
 <li><a href="../faq/index.html">Perguntas frequentes</a></li>
 <li><a href="../novidades/index.html">Novidades</a></li>
-<li><a href="../dificuldade/index.html" aria-current="page">Dificuldade e level cap</a></li>
-<li><a href="../mecanicas/index.html">Mecânicas e opções</a></li>
+<li><a href="../dificuldade/index.html" aria-current="page">Dificuldade e nível máximo</a></li>
+<li><a href="../mecanicas/index.html">Golpes de mapa e opções</a></li>
 </ul></details>
 <details open><summary>Guia da aventura</summary><ul>
 <li><a href="../guia/index.html">Visão geral</a></li>
-<li><a href="../guia/cap01/index.html">1. A primeira insígnia</a></li>
-<li><a href="../guia/cap02/index.html">2. Floaroma e Eterna</a></li>
-<li><a href="../guia/cap03/index.html">3. Hearthome</a></li>
-<li><a href="../guia/cap04/index.html">4. Solaceon e Veilstone</a></li>
-<li><a href="../guia/cap05/index.html">5. Pastoria</a></li>
-<li><a href="../guia/cap06/index.html">6. Celestic e Canalave</a></li>
-<li><a href="../guia/cap07/index.html">7. Os lagos e Snowpoint</a></li>
-<li><a href="../guia/cap08/index.html">8. Spear Pillar e Sunyshore</a></li>
-<li><a href="../guia/cap09/index.html">9. A Liga Pokémon</a></li>
+<li><a href="../guia/cap01/index.html"><i style="--a:var(--ty-rock)">1</i>A primeira insígnia</a></li>
+<li><a href="../guia/cap02/index.html"><i style="--a:var(--ty-grass)">2</i>Floaroma e Eterna</a></li>
+<li><a href="../guia/cap03/index.html"><i style="--a:var(--ty-ghost)">3</i>Hearthome</a></li>
+<li><a href="../guia/cap04/index.html"><i style="--a:var(--ty-fighting)">4</i>Solaceon e Veilstone</a></li>
+<li><a href="../guia/cap05/index.html"><i style="--a:var(--ty-water)">5</i>Pastoria</a></li>
+<li><a href="../guia/cap06/index.html"><i style="--a:var(--ty-steel)">6</i>Celestic e Canalave</a></li>
+<li><a href="../guia/cap07/index.html"><i style="--a:var(--ty-ice)">7</i>Os lagos e Snowpoint</a></li>
+<li><a href="../guia/cap08/index.html"><i style="--a:var(--ty-electric)">8</i>Spear Pillar e Sunyshore</a></li>
+<li><a href="../guia/cap09/index.html"><i style="--a:var(--ty-dragon)">9</i>A Liga Pokémon</a></li>
+<li><a href="../guia/pos-jogo/index.html"><i style="--a:var(--ty-fairy)">10</i>Pós-jogo</a></li>
+</ul></details>
+<details open><summary>Mapas</summary><ul>
+<li><a href="../mapas/index.html">Mapa de Sinnoh</a></li>
 <li><a href="../lugares/flower-paradise/index.html">Flower Paradise, a ilha</a></li>
-<li><a href="../guia/pos-jogo/index.html">10. Pós-jogo</a></li>
 </ul></details>
 <details open><summary>Referência</summary><ul>
 <li><a href="../onde-achar/index.html">Onde achar cada Pokémon</a></li>
@@ -56,27 +59,23 @@
 </ul></details></nav>
 <div class="wrap">
 <main id="conteudo">
-<div class="crumbs"><a href="../index.html">Início</a><span>/</span><a href="../dificuldade/index.html">Dificuldade</a><span>/</span></div>
-<h1>Dificuldade e level cap</h1>
+<div class="crumbs"><a href="../index.html">Início</a></div>
+<header class="capa com-foto" style="--a:var(--ty-steel)"><figure class="foto"><img src="../fotos/dificuldade.webp" width="768" height="576" alt="O menu de dificuldade: Easy, Normal e Hard" decoding="async"></figure><div class="capa-t"><h1>Dificuldade e nível máximo</h1><p class="lead">O jogo pergunta a dificuldade no começo, e a escolha não muda depois. No Normal e no Difícil existe um nível máximo (level cap) para cada insígnia: nele o seu Pokémon para de ganhar EXP. No Fácil a EXP não tem limite; só o Rare Candy para nesse nível.</p></div></header>
 
-<p class="lead">O jogo pergunta a dificuldade no começo, e a escolha não muda depois. No Normal e no Difícil existe um
-level cap: o seu Pokémon para de ganhar EXP no nível máximo da próxima insígnia. No Fácil a EXP não tem limite; só o
-Rare Candy para nesse nível.</p>
 <h2 id="modos">As três dificuldades</h2>
-<div class="v-vis"><div class="cartoes mini"><article class="cartao" ><header><span class="emb " style="--a:var(--ty-grass);--b:var(--ty-grass)" title="Planta"><svg class="sim " aria-hidden="true"><use href="#t-grass"/></svg></span><h4>Fácil</h4></header><p>Níveis e tamanho dos times como no Platinum original; os líderes e os rivais levam menos Pokémon do que no Normal, e ninguém segura item</p><p><small>Quem quer conhecer a história</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-water);--b:var(--ty-water)" title="Água"><svg class="sim " aria-hidden="true"><use href="#t-water"/></svg></span><h4>Normal</h4></header><p>Times completos, como na tabela de treinadores</p><p><small>A experiência pensada para o hack</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-fire);--b:var(--ty-fire)" title="Fogo"><svg class="sim " aria-hidden="true"><use href="#t-fire"/></svg></span><h4>Difícil</h4></header><p>Pokémon a mais em alguns líderes, atributos no máximo (IVs) e adversários que jogam melhor</p><p><small>Quem quer desafio de verdade</small></p></article></div></div><div class="v-lis"><div class="tab "><table><thead><tr><th>Modo</th><th>Times dos treinadores</th><th>Para quem</th></tr></thead><tbody><tr><td><b>Fácil</b></td><td>Níveis e tamanho dos times como no Platinum original; os líderes e os rivais levam menos Pokémon do que no Normal, e ninguém segura item</td><td>Quem quer conhecer a história</td></tr><tr><td><b>Normal</b></td><td>Times completos, como na tabela de treinadores</td><td>A experiência pensada para o hack</td></tr><tr><td><b>Difícil</b></td><td>Pokémon a mais em alguns líderes, atributos no máximo (IVs) e adversários que jogam melhor</td><td>Quem quer desafio de verdade</td></tr></tbody></table></div></div>
-<h2 id="cap">Level cap</h2>
-<p>No Normal e no Difícil, ao alcançar o cap, o Pokémon deixa de ganhar EXP até você vencer o próximo líder. Rare Candy não acaba,
-então dá para subir de nível rápido até o cap. No pós-jogo o cap vai a 100.</p>
-<div class="v-vis"><div class="colunas" role="img" aria-label="Roark: 14, Gardenia: 23, Fantina: 30, Maylene: 39, Wake: 49, Byron: 54, Candice: 59, Volkner: 66, Elite 4: 75, Pós-jogo: 100"><div class="col"><b>14</b><i style="height:24px;--a:var(--ty-rock)"><svg class="sim " aria-hidden="true"><use href="#t-rock"/></svg></i><span>Roark</span></div><div class="col"><b>23</b><i style="height:39px;--a:var(--ty-grass)"><svg class="sim " aria-hidden="true"><use href="#t-grass"/></svg></i><span>Gardenia</span></div><div class="col"><b>30</b><i style="height:51px;--a:var(--ty-ghost)"><svg class="sim " aria-hidden="true"><use href="#t-ghost"/></svg></i><span>Fantina</span></div><div class="col"><b>39</b><i style="height:66px;--a:var(--ty-fighting)"><svg class="sim " aria-hidden="true"><use href="#t-fighting"/></svg></i><span>Maylene</span></div><div class="col"><b>49</b><i style="height:83px;--a:var(--ty-water)"><svg class="sim " aria-hidden="true"><use href="#t-water"/></svg></i><span>Wake</span></div><div class="col"><b>54</b><i style="height:92px;--a:var(--ty-steel)"><svg class="sim " aria-hidden="true"><use href="#t-steel"/></svg></i><span>Byron</span></div><div class="col"><b>59</b><i style="height:100px;--a:var(--ty-ice)"><svg class="sim " aria-hidden="true"><use href="#t-ice"/></svg></i><span>Candice</span></div><div class="col"><b>66</b><i style="height:112px;--a:var(--ty-electric)"><svg class="sim " aria-hidden="true"><use href="#t-electric"/></svg></i><span>Volkner</span></div><div class="col"><b>75</b><i style="height:128px;--a:var(--ty-dragon)"><svg class="sim " aria-hidden="true"><use href="#t-dragon"/></svg></i><span>Elite 4</span></div><div class="col"><b>100</b><i style="height:170px;--a:var(--ty-fairy)"><svg class="sim " aria-hidden="true"><use href="#t-fairy"/></svg></i><span>Pós-jogo</span></div></div></div><div class="v-lis"><div class="tab "><table><thead><tr><th>Insígnias</th><th>Próximo líder</th><th>Nível máximo</th></tr></thead><tbody><tr><td>Nenhuma</td><td>Roark</td><td><b>14</b></td></tr><tr><td>1</td><td>Gardenia</td><td><b>23</b></td></tr><tr><td>2</td><td>Fantina</td><td><b>30</b></td></tr><tr><td>3</td><td>Maylene</td><td><b>39</b></td></tr><tr><td>4</td><td>Wake</td><td><b>49</b></td></tr><tr><td>5</td><td>Byron</td><td><b>54</b></td></tr><tr><td>6</td><td>Candice</td><td><b>59</b></td></tr><tr><td>7</td><td>Volkner</td><td><b>66</b></td></tr><tr><td>8</td><td>Elite 4 e Campeã</td><td><b>75</b></td></tr><tr><td>Campeão</td><td>Pós-jogo</td><td><b>100</b></td></tr></tbody></table></div></div>
-<h2 id="conveniencias">Conveniências</h2>
-<ul><li>Exp. Share para o time todo (pode desligar no PC).</li><li>Rare Candy infinito.</li>
-<li>Corrida sem segurar B e texto rápido desde o começo.</li><li>TMs infinitos, e o jogo oferece outro Repel quando um acaba.</li>
-<li>Lembrar golpes em Pastoria é grátis (sem Heart Scale), e os Move Tutors da Route 212, de Snowpoint e da Survival Area também.</li>
-<li>Golpes de mapa sem ensinar a ninguém: basta a insígnia de cada um. O Surf e o Waterfall pedem também o HM na mochila.
-Só o Fly ainda precisa de um Pokémon que saiba o golpe.</li></ul>
+<div class="v-vis"><div class="cartoes fotos3"><article class="cartao" ><header><span class="emb " style="--a:var(--ty-grass);--b:var(--ty-grass)" title="Planta"><svg class="sim " aria-hidden="true"><use href="#t-grass"/></svg></span><h3>Fácil</h3></header><p>Níveis como no Platinum original. Quase todos os líderes e rivais levam menos Pokémon do que no Normal, e ninguém segura item</p><p><small>Quem quer conhecer a história</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-water);--b:var(--ty-water)" title="Água"><svg class="sim " aria-hidden="true"><use href="#t-water"/></svg></span><h3>Normal</h3></header><p>Times completos, como na tabela de treinadores</p><p><small>A experiência pensada para o hack</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-fire);--b:var(--ty-fire)" title="Fogo"><svg class="sim " aria-hidden="true"><use href="#t-fire"/></svg></span><h3>Difícil</h3></header><p>Pokémon a mais em alguns líderes, atributos no máximo (IVs) e adversários que jogam melhor</p><p><small>Quem quer desafio de verdade</small></p></article></div></div><div class="v-lis"><div class="tab "><table><thead><tr><th>Modo</th><th>Times dos treinadores</th><th>Para quem</th></tr></thead><tbody><tr><td><b>Fácil</b></td><td>Níveis como no Platinum original. Quase todos os líderes e rivais levam menos Pokémon do que no Normal, e ninguém segura item</td><td>Quem quer conhecer a história</td></tr><tr><td><b>Normal</b></td><td>Times completos, como na tabela de treinadores</td><td>A experiência pensada para o hack</td></tr><tr><td><b>Difícil</b></td><td>Pokémon a mais em alguns líderes, atributos no máximo (IVs) e adversários que jogam melhor</td><td>Quem quer desafio de verdade</td></tr></tbody></table></div></div>
+<h2 id="cap">Nível máximo</h2>
+<p>No Normal e no Difícil, ao chegar no nível máximo, o Pokémon deixa de ganhar EXP até você vencer o próximo líder. O Rare Candy não acaba, então dá
+para subir rápido até ali: o primeiro está no chão da <a href="../mapas/route-202/index.html">Route 202</a>. No pós-jogo o nível máximo é 100.</p>
+<div class="v-vis"><div class="colunas" role="img" aria-label="até o Roark: 14, até a Gardenia: 23, até a Fantina: 30, até a Maylene: 39, até o Wake: 49, até o Byron: 54, até a Candice: 59, até o Volkner: 66, até a Elite 4: 75, pós-jogo: 100"><div class="col"><b>14</b><i style="height:24px;--a:var(--ty-rock)"><svg class="sim " aria-hidden="true"><use href="#t-rock"/></svg></i><span>até o Roark</span></div><div class="col"><b>23</b><i style="height:39px;--a:var(--ty-grass)"><svg class="sim " aria-hidden="true"><use href="#t-grass"/></svg></i><span>até a Gardenia</span></div><div class="col"><b>30</b><i style="height:51px;--a:var(--ty-ghost)"><svg class="sim " aria-hidden="true"><use href="#t-ghost"/></svg></i><span>até a Fantina</span></div><div class="col"><b>39</b><i style="height:66px;--a:var(--ty-fighting)"><svg class="sim " aria-hidden="true"><use href="#t-fighting"/></svg></i><span>até a Maylene</span></div><div class="col"><b>49</b><i style="height:83px;--a:var(--ty-water)"><svg class="sim " aria-hidden="true"><use href="#t-water"/></svg></i><span>até o Wake</span></div><div class="col"><b>54</b><i style="height:92px;--a:var(--ty-steel)"><svg class="sim " aria-hidden="true"><use href="#t-steel"/></svg></i><span>até o Byron</span></div><div class="col"><b>59</b><i style="height:100px;--a:var(--ty-ice)"><svg class="sim " aria-hidden="true"><use href="#t-ice"/></svg></i><span>até a Candice</span></div><div class="col"><b>66</b><i style="height:112px;--a:var(--ty-electric)"><svg class="sim " aria-hidden="true"><use href="#t-electric"/></svg></i><span>até o Volkner</span></div><div class="col"><b>75</b><i style="height:128px;--a:var(--ty-dragon)"><svg class="sim " aria-hidden="true"><use href="#t-dragon"/></svg></i><span>até a Elite 4</span></div><div class="col"><b>100</b><i style="height:170px;--a:var(--ty-fairy)"><svg class="sim " aria-hidden="true"><use href="#t-fairy"/></svg></i><span>pós-jogo</span></div></div></div><div class="v-lis"><div class="tab "><table><thead><tr><th>Insígnias</th><th>Próximo líder</th><th>Nível máximo</th></tr></thead><tbody><tr><td>Nenhuma</td><td>Roark</td><td><b>14</b></td></tr><tr><td>1</td><td>Gardenia</td><td><b>23</b></td></tr><tr><td>2</td><td>Fantina</td><td><b>30</b></td></tr><tr><td>3</td><td>Maylene</td><td><b>39</b></td></tr><tr><td>4</td><td>Wake</td><td><b>49</b></td></tr><tr><td>5</td><td>Byron</td><td><b>54</b></td></tr><tr><td>6</td><td>Candice</td><td><b>59</b></td></tr><tr><td>7</td><td>Volkner</td><td><b>66</b></td></tr><tr><td>8</td><td>Elite 4 e Campeã</td><td><b>75</b></td></tr><tr><td>Campeão</td><td>Pós-jogo</td><td><b>100</b></td></tr></tbody></table></div></div>
+<p>O que facilita o dia a dia (Exp. Share para o time todo, TMs infinitos, golpes de mapa sem ensinar) está em
+<a href="../mecanicas/index.html">Golpes de mapa e opções</a>.</p>
+<footer class="rodape">Projeto de fã, sem fins lucrativos e sem ligação com a Nintendo. Pokémon e a arte do jogo que aparece nas fotos e nos
+mapas pertencem à Nintendo, à Game Freak e à Creatures. Nenhuma ROM é oferecida aqui.</footer>
 </main>
-<aside class="toc"><b>Nesta página</b><ul><li><a href="#modos">As três dificuldades</a></li><li><a href="#cap">Level cap</a></li><li><a href="#conveniencias">Conveniências</a></li></ul></aside>
+<aside class="toc"><b>Nesta página</b><ul><li><a href="#modos">As três dificuldades</a></li><li><a href="#cap">Nível máximo</a></li></ul></aside>
 </div>
+<a class="acima" href="#">↑ Topo</a>
 <div id="busca" class="busca-modal" hidden><div class="caixa"><input id="q" placeholder="Buscar no site (Pokémon, cidade, item…)" autocomplete="off"><ul id="res"></ul></div></div>
 <script>window.RAIZ = "../";</script>
 <script src="../assets/site.js"></script>

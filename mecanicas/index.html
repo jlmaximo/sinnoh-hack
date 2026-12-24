@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mecânicas e opções · Sinnoh Hack</title>
+<title>Golpes de mapa e opções · Sinnoh Hack</title>
 <link rel="stylesheet" href="../assets/site.css">
 <script>document.documentElement.dataset.theme = localStorage.getItem("tema") || "auto"; document.documentElement.dataset.modo = localStorage.getItem("modo") || "visual";</script>
 </head>
@@ -12,7 +12,7 @@
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('nav-open')">☰</button>
-  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span><b>SINNOH</b> HACK<small>Platinum · versão 0.97 beta</small></span></a>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M2 16h9a5 5 0 0 0 10 0h9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg><span>SINNOH HACK<small>Platinum · versão 0.97 beta</small></span></a>
   <button class="busca" onclick="abrirBusca()">Buscar <kbd>Ctrl K</kbd></button>
   <div class="acoes">
     <div class="modo" role="group" aria-label="Modo de visão"><button type="button" data-m="visual">Visual</button><button type="button" data-m="lista">Lista</button></div><a class="ico" href="https://github.com/jlmaximo/sinnoh-hack" title="GitHub">GitHub</a>
@@ -24,22 +24,25 @@
 <li><a href="../patch/index.html">Aplicar o patch</a></li>
 <li><a href="../faq/index.html">Perguntas frequentes</a></li>
 <li><a href="../novidades/index.html">Novidades</a></li>
-<li><a href="../dificuldade/index.html">Dificuldade e level cap</a></li>
-<li><a href="../mecanicas/index.html" aria-current="page">Mecânicas e opções</a></li>
+<li><a href="../dificuldade/index.html">Dificuldade e nível máximo</a></li>
+<li><a href="../mecanicas/index.html" aria-current="page">Golpes de mapa e opções</a></li>
 </ul></details>
 <details open><summary>Guia da aventura</summary><ul>
 <li><a href="../guia/index.html">Visão geral</a></li>
-<li><a href="../guia/cap01/index.html">1. A primeira insígnia</a></li>
-<li><a href="../guia/cap02/index.html">2. Floaroma e Eterna</a></li>
-<li><a href="../guia/cap03/index.html">3. Hearthome</a></li>
-<li><a href="../guia/cap04/index.html">4. Solaceon e Veilstone</a></li>
-<li><a href="../guia/cap05/index.html">5. Pastoria</a></li>
-<li><a href="../guia/cap06/index.html">6. Celestic e Canalave</a></li>
-<li><a href="../guia/cap07/index.html">7. Os lagos e Snowpoint</a></li>
-<li><a href="../guia/cap08/index.html">8. Spear Pillar e Sunyshore</a></li>
-<li><a href="../guia/cap09/index.html">9. A Liga Pokémon</a></li>
+<li><a href="../guia/cap01/index.html"><i style="--a:var(--ty-rock)">1</i>A primeira insígnia</a></li>
+<li><a href="../guia/cap02/index.html"><i style="--a:var(--ty-grass)">2</i>Floaroma e Eterna</a></li>
+<li><a href="../guia/cap03/index.html"><i style="--a:var(--ty-ghost)">3</i>Hearthome</a></li>
+<li><a href="../guia/cap04/index.html"><i style="--a:var(--ty-fighting)">4</i>Solaceon e Veilstone</a></li>
+<li><a href="../guia/cap05/index.html"><i style="--a:var(--ty-water)">5</i>Pastoria</a></li>
+<li><a href="../guia/cap06/index.html"><i style="--a:var(--ty-steel)">6</i>Celestic e Canalave</a></li>
+<li><a href="../guia/cap07/index.html"><i style="--a:var(--ty-ice)">7</i>Os lagos e Snowpoint</a></li>
+<li><a href="../guia/cap08/index.html"><i style="--a:var(--ty-electric)">8</i>Spear Pillar e Sunyshore</a></li>
+<li><a href="../guia/cap09/index.html"><i style="--a:var(--ty-dragon)">9</i>A Liga Pokémon</a></li>
+<li><a href="../guia/pos-jogo/index.html"><i style="--a:var(--ty-fairy)">10</i>Pós-jogo</a></li>
+</ul></details>
+<details open><summary>Mapas</summary><ul>
+<li><a href="../mapas/index.html">Mapa de Sinnoh</a></li>
 <li><a href="../lugares/flower-paradise/index.html">Flower Paradise, a ilha</a></li>
-<li><a href="../guia/pos-jogo/index.html">10. Pós-jogo</a></li>
 </ul></details>
 <details open><summary>Referência</summary><ul>
 <li><a href="../onde-achar/index.html">Onde achar cada Pokémon</a></li>
@@ -56,22 +59,36 @@
 </ul></details></nav>
 <div class="wrap">
 <main id="conteudo">
-<div class="crumbs"><a href="../index.html">Início</a><span>/</span><a href="../mecanicas/index.html">Mecânicas</a><span>/</span></div>
-<h1>Mecânicas e opções</h1>
+<div class="crumbs"><a href="../index.html">Início</a></div>
+<h1>Golpes de mapa e opções</h1>
 
-<p class="lead">O que muda no dia a dia do jogo em relação ao Platinum original.</p>
+<p class="lead">O que ficou mais fácil no dia a dia do jogo, e o que dá para ligar e desligar.</p>
+<nav aria-label="Nesta página"><ul class="lugares atalhos"><li><a href="#golpes">Golpes de mapa</a></li><li><a href="#conveniencias">Conveniências</a></li><li><a href="#pc">Opções no PC</a></li><li><a href="#evolucoes">Evoluções por troca</a></li><li><a href="#relogio">Relógio</a></li></ul></nav>
+
+<h2 id="golpes">Golpes de mapa</h2>
+<p>Você não precisa ensinar HM a ninguém: com a insígnia certa, qualquer Pokémon do time corta a árvore, quebra a pedra ou nada. Só o Fly ainda pede um
+Pokémon que saiba o golpe.</p>
+<div class="v-vis"><div class="cartoes "><article class="cartao" ><header><span class="emb " style="--a:var(--ty-fighting);--b:var(--ty-fighting)" title="Lutador"><svg class="sim " aria-hidden="true"><use href="#t-fighting"/></svg></span><h3>Rock Smash</h3></header><p>Coal Badge, do Roark</p><p><small>Basta a insígnia.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-normal);--b:var(--ty-normal)" title="Normal"><svg class="sim " aria-hidden="true"><use href="#t-normal"/></svg></span><h3>Cut</h3></header><p>Forest Badge, da Gardenia</p><p><small>Basta a insígnia.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-flying);--b:var(--ty-flying)" title="Voador"><svg class="sim " aria-hidden="true"><use href="#t-flying"/></svg></span><h3>Defog</h3></header><p>Relic Badge, da Fantina</p><p><small>Na neblina, aparece no menu do time.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-flying);--b:var(--ty-flying)" title="Voador"><svg class="sim " aria-hidden="true"><use href="#t-flying"/></svg></span><h3>Fly</h3></header><p>Cobble Badge, da Maylene</p><p><small>O HM02, no chão do armazém da Galáctica, em <a href="../mapas/veilstone-city/index.html">Veilstone</a>, e um Pokémon que saiba o golpe.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-water);--b:var(--ty-water)" title="Água"><svg class="sim " aria-hidden="true"><use href="#t-water"/></svg></span><h3>Surf</h3></header><p>Fen Badge, do Wake</p><p><small>O HM03, que a anciã de <a href="../mapas/celestic-town/index.html">Celestic Town</a> dá no Capítulo 6.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-normal);--b:var(--ty-normal)" title="Normal"><svg class="sim " aria-hidden="true"><use href="#t-normal"/></svg></span><h3>Strength</h3></header><p>Mine Badge, do Byron</p><p><small>Basta a insígnia.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-normal);--b:var(--ty-normal)" title="Normal"><svg class="sim " aria-hidden="true"><use href="#t-normal"/></svg></span><h3>Rock Climb</h3></header><p>Icicle Badge, da Candice</p><p><small>Basta a insígnia.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-water);--b:var(--ty-water)" title="Água"><svg class="sim " aria-hidden="true"><use href="#t-water"/></svg></span><h3>Waterfall</h3></header><p>Beacon Badge, do Volkner</p><p><small>O HM07, que a Jasmine dá depois da <a href="../mapas/flower-paradise/index.html">Flower Paradise</a>.</small></p></article><article class="cartao" ><header><span class="emb " style="--a:var(--ty-normal);--b:var(--ty-normal)" title="Normal"><svg class="sim " aria-hidden="true"><use href="#t-normal"/></svg></span><h3>Flash</h3></header><p>Não pede insígnia</p><p><small>No escuro da <a href="../mapas/wayward-cave/index.html">Wayward Cave</a>, aparece no menu do time.</small></p></article></div></div><div class="v-lis"><div class="tab "><table><thead><tr><th>Golpe</th><th>Insígnia</th><th>O que mais precisa</th></tr></thead><tbody><tr><td><b>Rock Smash</b></td><td>Coal Badge, do Roark</td><td>-</td></tr><tr><td><b>Cut</b></td><td>Forest Badge, da Gardenia</td><td>-</td></tr><tr><td><b>Defog</b></td><td>Relic Badge, da Fantina</td><td>Na neblina, aparece no menu do time.</td></tr><tr><td><b>Fly</b></td><td>Cobble Badge, da Maylene</td><td>O HM02, no chão do armazém da Galáctica, em <a href="../mapas/veilstone-city/index.html">Veilstone</a>, e um Pokémon que saiba o golpe.</td></tr><tr><td><b>Surf</b></td><td>Fen Badge, do Wake</td><td>O HM03, que a anciã de <a href="../mapas/celestic-town/index.html">Celestic Town</a> dá no Capítulo 6.</td></tr><tr><td><b>Strength</b></td><td>Mine Badge, do Byron</td><td>-</td></tr><tr><td><b>Rock Climb</b></td><td>Icicle Badge, da Candice</td><td>-</td></tr><tr><td><b>Waterfall</b></td><td>Beacon Badge, do Volkner</td><td>O HM07, que a Jasmine dá depois da <a href="../mapas/flower-paradise/index.html">Flower Paradise</a>.</td></tr><tr><td><b>Flash</b></td><td>Nenhuma</td><td>No escuro da <a href="../mapas/wayward-cave/index.html">Wayward Cave</a>, aparece no menu do time.</td></tr></tbody></table></div></div>
+<h2 id="conveniencias">Conveniências</h2>
+<ul><li><b>Exp. Share</b> para o time todo, desde o começo.</li><li><b>Rare Candy</b> e <b>TMs</b> não acabam.</li>
+<li><b>Corrida</b> sem segurar B e texto rápido desde o começo.</li><li><b>Repel:</b> quando um acaba, o jogo oferece outro.</li>
+<li><b>Lembrar golpes</b> em Pastoria é grátis (sem Heart Scale), e os Move Tutors da Route 212, de Snowpoint e da Survival Area também.</li></ul>
 <h2 id="pc">Opções no PC</h2>
 <p>Em qualquer PC do Pokémon Center há um menu novo com três chaves:</p>
 <ul><li><b>EXP. SHARE</b>: liga ou desliga a EXP para o time todo.</li>
 <li><b>AUTO-RUN</b>: corre sem segurar B (segure B para andar).</li>
 <li><b>FOLLOWER</b>: liga ou desliga o Pokémon que segue você.</li></ul>
+<div class="v-vis"><div class="galeria "><figure class="foto"><img src="../fotos/seguidor-pikachu.webp" width="768" height="576" alt="Pikachu anda atrás de você na Route 201" loading=lazy decoding="async"><figcaption><b>FOLLOWER</b> ligado: o primeiro do time anda atrás de você</figcaption></figure><figure class="foto"><img src="../fotos/clima-chuva.webp" width="768" height="576" alt="Chuva no Café Cabin, na Route 210" loading=lazy decoding="async"><figcaption><b>Chuva</b>, conforme o dia</figcaption></figure><figure class="foto"><img src="../fotos/clima-neve.webp" width="768" height="576" alt="Neve no porto de Snowpoint City" loading=lazy decoding="async"><figcaption><b>Neve</b>, conforme o dia</figcaption></figure></div></div>
 <h2 id="evolucoes">Evoluções por troca</h2>
 <p>Quem evoluía por troca agora evolui segurando um item e subindo de nível. Veja <a href="../evolucoes/index.html">Evoluções por item</a>.</p>
 <h2 id="relogio">Relógio</h2>
 <p>O clima por dia e os eventos da semana usam o relógio do DS, que no emulador vem do relógio do computador.</p>
+<footer class="rodape">Projeto de fã, sem fins lucrativos e sem ligação com a Nintendo. Pokémon e a arte do jogo que aparece nas fotos e nos
+mapas pertencem à Nintendo, à Game Freak e à Creatures. Nenhuma ROM é oferecida aqui.</footer>
 </main>
-<aside class="toc"><b>Nesta página</b><ul><li><a href="#pc">Opções no PC</a></li><li><a href="#evolucoes">Evoluções por troca</a></li><li><a href="#relogio">Relógio</a></li></ul></aside>
+<aside class="toc"><b>Nesta página</b><ul><li><a href="#golpes">Golpes de mapa</a></li><li><a href="#conveniencias">Conveniências</a></li><li><a href="#pc">Opções no PC</a></li><li><a href="#evolucoes">Evoluções por troca</a></li><li><a href="#relogio">Relógio</a></li></ul></aside>
 </div>
+<a class="acima" href="#">↑ Topo</a>
 <div id="busca" class="busca-modal" hidden><div class="caixa"><input id="q" placeholder="Buscar no site (Pokémon, cidade, item…)" autocomplete="off"><ul id="res"></ul></div></div>
 <script>window.RAIZ = "../";</script>
 <script src="../assets/site.js"></script>
