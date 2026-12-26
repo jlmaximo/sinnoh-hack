@@ -50,7 +50,7 @@
     passo(1, "ok", `1. ${titulo} (${codigo}), ${(rom.length / 1048576).toFixed(0)} MiB`);
     passo(2, "vez", "2. Baixando o patch…");
     try {
-      const r = await fetch("sinnoh_hack.bps");
+      const r = await fetch("stolen_spring.bps");
       if (!r.ok) throw 0;
       await comPatch(new Uint8Array(await r.arrayBuffer()));
     } catch (e) {
@@ -87,6 +87,6 @@
   drop.ondrop = e => { e.preventDefault(); drop.classList.remove("sobre"); if (e.dataTransfer.files[0]) comRom(e.dataTransfer.files[0]); };
   $("salvar").onclick = () => {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([resultado])); a.download = "sinnoh_hack.nds"; a.click();
+    a.href = URL.createObjectURL(new Blob([resultado])); a.download = "stolen_spring.nds"; a.click();
   };
 })();
